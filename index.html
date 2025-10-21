@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quick Question</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f1724;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 10px;
+      width: 300px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+    input {
+      background: #334155;
+      color: white;
+    }
+    button {
+      background: #7c3aed;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #6d28d
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Brian's Survey</h2>
+    <p> <h3> Fill the following: </h3> </p>
+
+    <form id="survey">
+      <p> <i> Name: </i> </p>
+	  <p> <input type="text" id="name" placeholder="Your name" required> </p>
+    <p><i>Favourite colour: </i> </p>
+	<p> <input type="color" id="color"  value="#7c3aed"> </p>
+      <button type="submit">Continue</button>
+    </form>
+  </div>
+  <script>
+    document.getElementById('survey').addEventListener('submit', function(e) {
+      e.preventDefault();
+      window.location.href = "https://youtu.be/dQw4w9WgXcQ?si=A9fpD5ZTyPHbnF4G";
+    });
+  </script>
+</body>
+</html>
